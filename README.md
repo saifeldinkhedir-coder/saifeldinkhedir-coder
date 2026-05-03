@@ -1,4 +1,4 @@
-# 🌊 Seifeldin M.G. Alkedir
+# 🌊 Seifeldin M.G. Alkhedir
 
 **Researcher & Developer · University of Khartoum**  
 **ORCID:** [0000-0003-0821-2991](https://orcid.org/0000-0003-0821-2991)
@@ -42,12 +42,12 @@ I build open-source platforms at the intersection of **satellite hydrology**, **
 
 | Index | Full Name | Description |
 |---|---|---|
-| **ATDI** | Alkedir Transparency Deficit Index | Daily satellite-based compliance indicator |
+| **ATDI** | Alkhedir Transparency Deficit Index | Daily satellite-based compliance indicator |
 | **HIFD** | Human-Induced Flow Deficit | Annual volumetric downstream flow reduction |
-| **AFSF** | Alkedir Forensic Signal Factor | Anthropogenic vs natural signal separator |
-| **AHLB** | Alkedir HBV-Legal Bridge | HBV physics → UNWC article flags |
-| **ASI** | Alkedir Sovereignty Index | Composite governance metric |
-| **ATCI** | Alkedir Treaty Compliance Index | Triggered UNWC articles / total × 100% |
+| **AFSF** | Alkhedir Forensic Signal Factor | Anthropogenic vs natural signal separator |
+| **AHLB** | Alkhedir HBV-Legal Bridge | HBV physics → UNWC article flags |
+| **ASI** | Alkhedir Sovereignty Index | Composite governance metric |
+| **ATCI** | Alkhedir Treaty Compliance Index | Triggered UNWC articles / total × 100% |
 
 ### Key Results — Blue Nile (GERD) Primary Case Study
 
